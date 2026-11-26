@@ -1,350 +1,298 @@
-<!DOCTYPE html>
-<html lang="en-GB">
+<!doctype html>
+<html lang="en">
 <head>
-<meta charset="UTF-8">
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Waste to Energy (UK) Ltd — energy &amp; industrial equipment supply</title>
-<meta name="description" content="Waste to Energy (UK) Ltd sources energy, renewable and industrial equipment and advises on energy and commodities opportunities. UK-registered, established 2014.">
-<link rel="icon" type="image/svg+xml" href="data:image/svg+xml,%3Csvg xmlns=%27http://www.w3.org/2000/svg%27 viewBox=%270 0 64 64%27%3E%3Crect width=%2764%27 height=%2764%27 rx=%2712%27 fill=%27%2312304A%27/%3E%3Crect x=%2710%27 y=%2742%27 width=%2744%27 height=%276%27 fill=%27%231F7A8C%27/%3E%3Ctext x=%2732%27 y=%2740%27 font-family=%27Arial,sans-serif%27 font-size=%2734%27 font-weight=%27bold%27 text-anchor=%27middle%27 fill=%27%23FFFFFF%27%3EW%3C/text%3E%3C/svg%3E">
-<meta name="theme-color" content="#12304A">
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<style>
+  :root { color-scheme: light; }
+  html { -webkit-text-size-adjust: 100%; }
+  body { margin: 0; }
+  img { max-width: 100%; height: auto; }
+  [hidden] { display: none !important; }
+</style>
+<title>MOOZARS</title>
+<meta name="claude:viewport-fit-sides" content="cover">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-<link href="https://fonts.googleapis.com/css2?family=Lato:ital,wght@0,400;0,700;0,900;1,400&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500;9..144,600&family=Inter:wght@400;500;600;700&display=swap">
 <style>
-  :root {
-    --navy: #12304A;
-    --navy-2: #0D2438;
-    --teal: #1F7A8C;
-    --teal-soft: #9FC3CC;
-    --teal-pale: #D5E6EA;
-    --sand: #F1EDE4;
-    --line: #C9C2B3;
-    --ink: #2B3036;
-    --muted: #6B7077;
-    --white: #ffffff;
-  }
-  * { margin:0; padding:0; box-sizing:border-box; }
-  html { scroll-behavior:smooth; scroll-padding-top:76px; }
-  body {
-    font-family:"Lato","Carlito","Calibri","Segoe UI",Arial,sans-serif;
-    color:var(--ink); background:var(--white); line-height:1.6;
-    -webkit-font-smoothing:antialiased;
-  }
-  .wrap { max-width:1120px; margin:0 auto; padding:0 32px; }
-  @media (max-width:640px){ .wrap{ padding:0 16px; } }
-  .u { letter-spacing:0.14em; text-transform:uppercase; font-size:0.72rem; font-weight:700; }
+/* Layout: single-column mobile-first site; full-bleed navy bands with centred max-width inner wrappers; gold hairline accents */
+:root{
+  --navy:#0E2148; --navy-2:#14346B; --ink:#1B2430; --paper:#FBFCFE;
+  --muted:#5A6676; --line:#E2E8F1; --gold:#B8923A; --gold-soft:#D9B25A;
+  --green:#2E6B45; --green-bg:#EAF4EC; --card:#F4F7FB;
+  --band:#0E2148; --on-navy:#DCE6F5;
+  --maxw:1000px;
+  --display:"Fraunces", Georgia, "Times New Roman", serif;
+  --body:"Inter", system-ui, -apple-system, "Segoe UI", Roboto, sans-serif;
+}
+@media (prefers-color-scheme: dark){ :root:not([data-theme="light"]){
+  --paper:#0C1119; --ink:#E6ECF5; --muted:#9FB0C4; --line:#223047; --card:#121A28;
+  --green-bg:#122017; color-scheme:dark;
+}}
+:root[data-theme="dark"]{
+  --paper:#0C1119; --ink:#E6ECF5; --muted:#9FB0C4; --line:#223047; --card:#121A28;
+  --green-bg:#122017; color-scheme:dark;
+}
+*{box-sizing:border-box;}
+body{background:var(--paper); color:var(--ink); font-family:var(--body); line-height:1.6; margin:0;
+  -webkit-font-smoothing:antialiased;}
+h1,h2,h3{font-family:var(--display); font-weight:600; line-height:1.12; text-wrap:balance; margin:0;}
+p{margin:0;}
+a{color:inherit;}
+.wrap{max-width:var(--maxw); margin:0 auto;
+  padding-left:max(20px, env(safe-area-inset-left,0px)); padding-right:max(20px, env(safe-area-inset-right,0px));}
+.eyebrow{font-family:var(--body); font-size:.72rem; letter-spacing:.22em; text-transform:uppercase; color:var(--gold); font-weight:600;}
 
-  /* Header */
-  header { background:var(--white); border-bottom:1px solid var(--line); position:sticky; top:0; z-index:10; }
-  .bar { display:flex; align-items:center; justify-content:space-between; height:70px; }
-  .brand { display:flex; align-items:center; gap:12px; text-decoration:none; }
-  .brand .tick { width:6px; height:26px; background:var(--teal); }
-  .brand .mark { font-weight:900; font-size:1.08rem; color:var(--navy); letter-spacing:-0.005em; }
-  .brand .mark b { color:var(--teal); font-weight:900; }
-  .brand .sub { color:var(--muted); }
-  .nav-links { display:flex; }
-  .nav-links a { color:var(--navy); text-decoration:none; margin-left:28px; padding:6px 0; border-bottom:2px solid transparent; transition:border-color .2s,color .2s; }
-  .nav-links a:hover { color:var(--teal); border-bottom-color:var(--teal); }
-  @media (max-width:760px){ .nav-links{ display:none; } }
+/* ---- top bar ---- */
+.nav{position:sticky; top:env(safe-area-inset-top,0px); z-index:20; background:var(--band);
+  border-bottom:1px solid rgba(255,255,255,.08);}
+body::before{content:""; position:fixed; inset:0 0 auto; height:env(safe-area-inset-top,0px); z-index:21; background:var(--band);}
+.nav .wrap{display:flex; align-items:center; justify-content:space-between; padding-block:14px;}
+.brand{font-family:var(--display); color:#fff; font-weight:600; font-size:1.25rem; letter-spacing:.18em;}
+.nav-tag{color:var(--on-navy); font-size:.7rem; letter-spacing:.18em; text-transform:uppercase;}
 
-  /* Hero: matches PDF cover */
-  .hero { background:var(--navy); color:var(--white); position:relative; overflow:hidden; }
-  .hero-inner { padding:96px 32px 84px; position:relative; z-index:2; }
-  @media (max-width:640px){ .hero-inner{ padding:64px 16px 56px; } }
-  .hero .eyebrow { color:var(--teal-soft); margin-bottom:28px; }
-  .hero h1 { font-size:clamp(2.3rem,5.4vw,3.9rem); line-height:1.06; font-weight:900; letter-spacing:-0.015em; max-width:17ch; }
-  .hero .rule { width:110px; height:6px; background:var(--teal); margin:30px 0 28px; }
-  .hero p.lead { font-size:1.2rem; color:var(--teal-pale); max-width:56ch; margin-bottom:40px; }
-  .hero::after {
-    content:""; position:absolute; top:0; right:0; width:42%; height:100%;
-    background:linear-gradient(90deg, rgba(31,122,140,0) 0%, rgba(31,122,140,0.16) 100%);
-    pointer-events:none;
-  }
-  .hero-band { height:5px; background:var(--teal); }
-  .cta-row { display:flex; gap:14px; flex-wrap:wrap; }
-  .btn { font-weight:700; font-size:0.95rem; padding:15px 30px; border-radius:2px; text-decoration:none; display:inline-block;
-         transition:transform .15s,background .2s,border-color .2s,color .2s; }
-  .btn-primary { background:var(--teal); color:var(--white); }
-  .btn-primary:hover { background:#17687A; transform:translateY(-1px); }
-  .btn-ghost { color:var(--white); border:1px solid rgba(159,195,204,0.6); }
-  .btn-ghost:hover { border-color:var(--white); background:rgba(255,255,255,0.06); }
-  .btn-navy { background:var(--navy); color:var(--white); }
-  .btn-navy:hover { background:var(--teal); }
+/* ---- hero ---- */
+.hero{background:
+   radial-gradient(120% 90% at 85% 10%, rgba(184,146,58,.16), transparent 55%),
+   radial-gradient(100% 120% at 0% 100%, rgba(95,168,201,.14), transparent 50%),
+   linear-gradient(160deg, var(--navy), var(--navy-2) 70%, #0A1A3C);
+  color:#fff; position:relative; overflow:hidden;}
+.hero .wrap{padding-block:clamp(48px,11vw,104px);}
+.hero .eyebrow{color:var(--gold-soft);}
+.hero h1{color:#fff; font-size:clamp(2.1rem,7vw,3.9rem); margin:16px 0 0; max-width:16ch;}
+.hero .lede{color:var(--on-navy); font-size:clamp(1.02rem,2.4vw,1.2rem); margin-top:20px; max-width:52ch;}
+.hero .status{display:inline-flex; align-items:center; gap:9px; margin-top:28px; font-size:.82rem;
+  color:#EAF0FA; background:rgba(255,255,255,.07); border:1px solid rgba(255,255,255,.14);
+  padding:8px 14px; border-radius:999px;}
+.dot{width:8px; height:8px; border-radius:50%; background:var(--gold-soft); box-shadow:0 0 0 4px rgba(217,178,90,.25);}
+.hero .cta{margin-top:30px; display:flex; gap:12px; flex-wrap:wrap;}
+.btn{display:inline-block; font-weight:600; font-size:.92rem; padding:12px 22px; border-radius:7px; text-decoration:none;}
+.btn-gold{background:var(--gold); color:#1a1405;}
+.btn-ghost{border:1px solid rgba(255,255,255,.3); color:#fff;}
+.hero-edge{height:5px; background:linear-gradient(90deg, var(--navy), var(--gold) 55%, var(--gold-soft));}
 
-  /* Fact strip: like the PDF "at a glance" rows */
-  .strip { background:var(--sand); border-bottom:1px solid var(--line); }
-  .strip .wrap { display:grid; grid-template-columns:repeat(3,1fr); }
-  @media (max-width:720px){ .strip .wrap{ grid-template-columns:1fr; } }
-  .strip .item { padding:26px 24px 24px 0; border-left:3px solid var(--teal); padding-left:18px; margin:22px 0; }
-  .strip .item .n { display:block; font-weight:900; font-size:1.35rem; color:var(--navy); }
-  .strip .item .l { color:var(--muted); font-size:0.92rem; }
+/* ---- section scaffold ---- */
+section{padding-block:clamp(44px,8vw,78px);}
+.sec-head{max-width:60ch;}
+.sec-head h2{font-size:clamp(1.6rem,4.5vw,2.35rem); margin-top:10px;}
+.sec-head p{color:var(--muted); margin-top:14px; font-size:1.02rem;}
 
-  section { padding:88px 0; }
-  @media (max-width:640px){ section{ padding:60px 0; } }
-  .sec-label { color:var(--teal); margin-bottom:14px; }
-  h2 { font-size:clamp(1.7rem,3.4vw,2.4rem); font-weight:900; color:var(--navy); letter-spacing:-0.012em; max-width:24ch; margin-bottom:18px; line-height:1.12; }
-  .sec-intro { color:var(--ink); font-size:1.1rem; max-width:62ch; }
+/* ---- what it does: three cards ---- */
+.grid3{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:34px;}
+.card{background:var(--card); border:1px solid var(--line); border-radius:12px; padding:24px; min-width:0;}
+.card .k{font-family:var(--display); font-size:1.15rem; color:var(--navy); margin-bottom:8px;}
+:root[data-theme="dark"] .card .k, :root:not([data-theme="light"]) .card .k{color:var(--gold-soft);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .card .k{color:var(--gold-soft);}}
+.card p{color:var(--muted); font-size:.95rem;}
 
-  /* Capabilities */
-  .cap-grid { display:grid; grid-template-columns:repeat(3,1fr); gap:22px; margin-top:48px; }
-  @media (max-width:880px){ .cap-grid{ grid-template-columns:1fr 1fr; } }
-  @media (max-width:600px){ .cap-grid{ grid-template-columns:1fr; } }
-  .cap { background:var(--sand); border-top:3px solid var(--teal); padding:30px 28px 30px; }
-  .cap .idx { color:var(--teal); font-weight:900; font-size:0.82rem; letter-spacing:0.1em; }
-  .cap h3 { font-size:1.22rem; font-weight:900; color:var(--navy); margin:10px 0 8px; }
-  .cap p { color:var(--ink); font-size:0.98rem; }
+/* ---- cycle (numbered steps) ---- */
+.cycle{display:grid; grid-template-columns:repeat(3,1fr); gap:16px; margin-top:34px;}
+.step{position:relative; background:var(--card); border:1px solid var(--line); border-radius:12px; padding:22px 20px; min-width:0;}
+.step .n{font-family:var(--display); font-size:1.5rem; color:var(--gold); line-height:1;}
+.step h3{font-size:1.05rem; margin:10px 0 6px; color:var(--ink);}
+.step p{color:var(--muted); font-size:.92rem;}
 
-  .cap.wide { grid-column:1/-1; background:var(--navy); border-top-color:var(--teal); color:var(--teal-pale); padding:40px 36px; }
-  .cap.wide .idx { color:var(--teal-soft); }
-  .cap.wide h3 { color:var(--white); font-size:1.45rem; }
-  .cap.wide p { color:var(--teal-pale); }
-  .cap.wide .wide-in { display:grid; grid-template-columns:1.1fr 1fr; gap:30px 48px; align-items:start; }
-  @media (max-width:820px){ .cap.wide .wide-in{ grid-template-columns:1fr; } .cap.wide{ padding:32px 22px; } }
-  .cap ul { list-style:none; }
-  .cap.wide li { color:var(--white); font-size:0.98rem; padding:11px 0 11px 20px; border-top:1px solid rgba(159,195,204,0.28); position:relative; }
-  .cap.wide li:first-child { border-top:0; padding-top:2px; }
-  .cap.wide li::before { content:""; position:absolute; left:0; top:1.25em; width:8px; height:8px; background:var(--teal); }
-  .cap.wide li:first-child::before { top:.65em; }
+/* ---- liquidity feature band ---- */
+.feature{background:var(--band); color:#fff;}
+.feature .inner{display:grid; grid-template-columns:1.1fr .9fr; gap:40px; align-items:center;}
+.feature h2{color:#fff; font-size:clamp(1.6rem,4.5vw,2.3rem);}
+.feature .eyebrow{color:var(--green-bg);}
+.feature p{color:var(--on-navy); margin-top:16px; font-size:1.05rem;}
+.feature .pull{margin-top:22px; border-left:3px solid var(--gold); padding-left:18px;
+  font-family:var(--display); font-size:1.3rem; color:#fff; line-height:1.3;}
+.liq-panel{border-radius:14px; border:1px solid rgba(255,255,255,.14);
+  background:linear-gradient(135deg, rgba(255,255,255,.07), rgba(255,255,255,.02));
+  padding:30px 28px; max-width:100%;}
+.liq-panel .liq-stat{font-family:var(--display); font-size:1.5rem; color:var(--gold-soft); line-height:1.1;}
+.liq-panel p{color:var(--on-navy); margin-top:8px; font-size:.98rem;}
+.liq-rule{height:1px; background:rgba(255,255,255,.14); margin:22px 0;}
 
-  /* Markets: sand band with table-style rows */
-  .markets { background:var(--sand); border-top:1px solid var(--line); border-bottom:1px solid var(--line); }
-  .m-table { margin-top:44px; background:var(--white); border:1px solid var(--line); }
-  .m-row { display:grid; grid-template-columns:280px 1fr; border-top:1px solid var(--line); }
-  .m-row:first-child { border-top:0; }
-  .m-row.head { background:var(--navy); color:var(--white); }
-  .m-row > div { padding:16px 20px; }
-  .m-row.head > div { padding:12px 20px; }
-  .m-row h4 { font-size:1.02rem; font-weight:700; color:var(--navy); }
-  .m-row p { color:var(--ink); font-size:0.98rem; }
-  .m-row:nth-child(odd):not(.head) { background:#FAF8F3; }
-  @media (max-width:640px){ .m-row{ grid-template-columns:1fr; } .m-row > div + div{ padding-top:0; } .m-row.head > div + div{ display:none; } }
+/* ---- facts row ---- */
+.facts{display:grid; grid-template-columns:repeat(3,1fr); gap:18px; margin-top:30px;}
+.fact{border-top:3px solid var(--gold); padding-top:14px;}
+.fact .big{font-family:var(--display); font-size:1.9rem; color:var(--navy); font-variant-numeric:tabular-nums;}
+:root[data-theme="dark"] .fact .big, :root:not([data-theme="light"]) .fact .big{color:var(--gold-soft);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .fact .big{color:var(--gold-soft);}}
+.fact .lab{color:var(--muted); font-size:.9rem; margin-top:4px;}
 
-  /* Approach */
-  .a-list { margin-top:46px; display:grid; grid-template-columns:repeat(2,1fr); gap:22px; }
-  @media (max-width:720px){ .a-list{ grid-template-columns:1fr; } }
-  .a-item { border-left:3px solid var(--teal); background:var(--sand); padding:22px 24px; }
-  .a-item h4 { font-size:1.06rem; font-weight:900; color:var(--navy); margin-bottom:6px; }
-  .a-item p { color:var(--ink); font-size:0.98rem; }
+/* ---- status / honesty ---- */
+.status-card{background:var(--green-bg); border:1px solid var(--line); border-left:5px solid var(--green);
+  border-radius:12px; padding:24px 26px; margin-top:30px;}
+.status-card h3{font-family:var(--body); font-weight:700; font-size:1rem; color:var(--green); margin-bottom:8px;}
+.status-card p{color:var(--ink); font-size:.98rem;}
+.status-card ul{margin:12px 0 0; padding-left:20px; color:var(--muted); font-size:.95rem;}
+.status-card li{margin-bottom:5px;}
 
-  /* About */
-  .about { border-top:1px solid var(--line); }
-  .about-grid { display:grid; grid-template-columns:1fr 2fr; gap:48px; }
-  @media (max-width:820px){ .about-grid{ grid-template-columns:1fr; gap:10px; } }
-  .about p { color:var(--ink); font-size:1.06rem; max-width:66ch; margin-bottom:16px; }
+/* ---- corporate / contact ---- */
+.corp{display:grid; grid-template-columns:repeat(2,1fr); gap:28px; margin-top:28px;}
+.corp .block h3{font-family:var(--body); font-weight:700; font-size:.78rem; letter-spacing:.14em;
+  text-transform:uppercase; color:var(--gold); margin-bottom:10px;}
+.corp .block p{color:var(--muted); font-size:.97rem;}
+.corp a{color:var(--navy); text-decoration:none; border-bottom:1px solid var(--line);}
+:root[data-theme="dark"] .corp a, :root:not([data-theme="light"]) .corp a{color:var(--gold-soft);}
+@media (prefers-color-scheme:dark){:root:not([data-theme="light"]) .corp a{color:var(--gold-soft);}}
 
-  /* Contact: navy panel like PDF cover */
-  .contact { background:var(--navy); color:var(--teal-pale); }
-  .contact .sec-label { color:var(--teal-soft); }
-  .contact h2 { color:var(--white); }
-  .contact-grid { display:grid; grid-template-columns:1.2fr 1fr; gap:56px; align-items:start; }
-  @media (max-width:820px){ .contact-grid{ grid-template-columns:1fr; gap:30px; } }
-  .contact .lead { font-size:1.08rem; color:var(--teal-pale); max-width:52ch; }
-  .rule-sm { width:80px; height:5px; background:var(--teal); margin:24px 0; }
-  .cbox { background:var(--white); color:var(--ink); border-left:4px solid var(--teal); padding:28px 28px 30px; }
-  .cfield { padding:10px 0; border-bottom:1px solid #E4DED2; }
-  .cfield:first-child { padding-top:0; }
-  .cfield .k { color:var(--teal); font-size:0.68rem; }
-  .cfield .v { font-size:1.05rem; color:var(--navy); font-weight:700; overflow-wrap:anywhere; }
-  .cfield .v a { color:var(--navy); text-decoration:none; border-bottom:2px solid var(--teal); }
-  .cfield .v a:hover { color:var(--teal); }
-  .cbox .btn { margin-top:20px; }
+.cycle4{grid-template-columns:repeat(4,1fr);}
+@media (max-width:820px){.cycle4{grid-template-columns:1fr 1fr;}}
+@media (max-width:520px){.cycle4{grid-template-columns:1fr;}}
+.src{font-size:.78rem; color:var(--muted); margin-top:18px;}
+.src a{color:inherit;}
+/* ---- footer ---- */
+.foot{background:var(--band); color:var(--on-navy);}
+.foot .wrap{padding-block:30px; display:flex; flex-wrap:wrap; gap:14px; justify-content:space-between; font-size:.82rem;}
+.foot .brand{font-size:1rem;}
 
-  footer { background:var(--navy-2); color:var(--teal-soft); padding:40px 0; }
-  footer .wrap { display:flex; flex-wrap:wrap; justify-content:space-between; gap:22px; }
-  footer .fbrand { color:var(--white); font-weight:900; margin-bottom:6px; }
-  footer .fbrand b { color:var(--teal-soft); }
-  footer p { font-size:0.84rem; max-width:58ch; line-height:1.7; }
-  .legal { font-size:0.78rem; color:#7FA4AE; }
-  .legal a { color:var(--teal-soft); text-decoration:underline; text-underline-offset:2px; }
-  .legal a:hover { color:var(--white); }
-
-  ::selection { background:var(--teal); color:#fff; }
-  a:focus-visible,.btn:focus-visible { outline:2px solid var(--teal-soft); outline-offset:3px; }
-  @media (prefers-reduced-motion:reduce){ *{ scroll-behavior:auto; transition:none!important; } }
+/* ---- responsive ---- */
+@media (max-width:820px){
+  .grid3,.cycle,.facts{grid-template-columns:1fr 1fr;}
+  .feature .inner{grid-template-columns:1fr;}
+  .corp{grid-template-columns:1fr;}
+}
+@media (max-width:520px){
+  .grid3,.cycle,.facts{grid-template-columns:1fr;}
+}
+@media (max-width:380px){
+  .nav-tag{display:none;}
+}
+@media (prefers-reduced-motion:reduce){*{animation:none!important; transition:none!important;}}
+a:focus-visible,.btn:focus-visible{outline:2px solid var(--gold-soft); outline-offset:3px;}
 </style>
-</head>
-<body>
 
-<header>
-  <div class="wrap bar">
-    <a class="brand" href="#top" aria-label="Waste to Energy (UK) Ltd, home">
-      <span class="tick" aria-hidden="true"></span>
-      <span class="mark">Waste to Energy <b>(UK)</b></span>
-      <span class="u sub">Est. 2014</span>
-    </a>
-    <nav class="nav-links u" aria-label="Main">
-      <a href="#capabilities">Capabilities</a>
-      <a href="#markets">Markets</a>
-      <a href="#approach">Approach</a>
-      <a href="#about">About</a>
-      <a href="#contact">Contact</a>
-    </nav>
+<nav class="nav"><div class="wrap">
+  <span class="brand">MOOZARS</span>
+  <span class="nav-tag">Real-World Asset Tokenisation</span>
+</div></nav>
+
+<header class="hero">
+  <div class="wrap">
+    <span class="eyebrow">Tokenisation of real-world assets &middot; United Kingdom</span>
+    <h1>Real-world assets, structured for institutional investors</h1>
+    <p class="lede">MOOZARS is a UK company that sources and structures real-world asset transactions, starting with energy and established businesses. The assets are issued in tokenised form through FCA-regulated platforms, to professional and institutional investors.</p>
+    <span class="status"><span class="dot"></span>In development &middot; UK company</span>
+    <div class="cta">
+      <a class="btn btn-gold" href="#model">How it works</a>
+      <a class="btn btn-ghost" href="#contact">Contact</a>
+    </div>
   </div>
 </header>
+<div class="hero-edge"></div>
 
-<main id="top">
-<div class="hero">
-  <div class="wrap hero-inner">
-    <div class="u eyebrow">Energy &amp; industrial equipment supply &nbsp;&middot;&nbsp; Energy &amp; commodities advisory</div>
-    <h1>Sourcing the equipment that builds and powers.</h1>
-    <div class="rule" aria-hidden="true"></div>
-    <p class="lead">Waste to Energy (UK) Ltd connects international buyers with capable manufacturers of energy, renewable and industrial equipment — sourced directly, verified properly, delivered where it's needed.</p>
-    <div class="cta-row">
-      <a href="#contact" class="btn btn-primary">Get in touch</a>
-      <a href="#capabilities" class="btn btn-ghost">What we do</a>
+<section id="what">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">What MOOZARS does</span>
+      <h2>From asset owner to institutional investor</h2>
+      <p>Tokenisation divides ownership of a large asset into digital units that several investors can hold. Each unit is recorded on a shared ledger that all parties can check. MOOZARS brings the asset, the structure and the investors together.</p>
     </div>
-  </div>
-</div>
-<div class="hero-band" aria-hidden="true"></div>
-
-<div class="strip">
-  <div class="wrap">
-    <div class="item"><span class="n">Est. 2014</span><span class="l">Registered in England &amp; Wales</span></div>
-    <div class="item"><span class="n">VAT registered</span><span class="l">A recognised trading entity</span></div>
-    <div class="item"><span class="n">Multi-market</span><span class="l">Supplying across international markets</span></div>
-  </div>
-</div>
-
-<section id="capabilities">
-  <div class="wrap">
-    <div class="u sec-label">Capabilities</div>
-    <h2>Direct sourcing across energy and industry.</h2>
-    <p class="sec-intro">We work across a broad range of energy and industrial equipment, matching each requirement to manufacturers with the capacity, quality and documentation to deliver. Our focus is straightforward: the right equipment, properly specified, from a source we've verified.</p>
-
-    <div class="cap-grid">
-      <div class="cap">
-        <div class="idx">01</div>
-        <h3>Renewable energy</h3>
-        <p>Solar generation, storage and off-grid power solutions for markets where reliable energy is in demand.</p>
-      </div>
-      <div class="cap">
-        <div class="idx">02</div>
-        <h3>Power &amp; electrical</h3>
-        <p>Generation, distribution and electrical equipment — sourced where lead times and value work in the buyer's favour.</p>
-      </div>
-      <div class="cap">
-        <div class="idx">03</div>
-        <h3>Waste &amp; environmental</h3>
-        <p>Waste treatment and waste-to-energy equipment, from modular units to larger project supply.</p>
-      </div>
-      <div class="cap">
-        <div class="idx">04</div>
-        <h3>Industrial equipment</h3>
-        <p>A wider range of industrial and infrastructure equipment, sourced to specification for project and trade buyers.</p>
-      </div>
-      <div class="cap">
-        <div class="idx">05</div>
-        <h3>Sourcing &amp; verification</h3>
-        <p>Supplier vetting, specification, inspection and documentation — the diligence that protects a purchase.</p>
-      </div>
-      <div class="cap">
-        <div class="idx">06</div>
-        <h3>Logistics &amp; delivery</h3>
-        <p>Freight, export documentation and delivery coordinated to the destination market's requirements.</p>
-      </div>
-      <div class="cap wide">
-        <div class="wide-in">
-          <div>
-            <div class="idx">07</div>
-            <h3>Energy &amp; Commodities Advisory</h3>
-            <p>We support clients in the energy and petroleum sectors with opportunity origination, market assessment and project structuring. Working alongside specialist operators, lenders, insurers and legal advisers, we help bring together the parties needed to take commercial opportunities from concept to execution, with compliance built in from the start.</p>
-          </div>
-          <ul>
-            <li>Market and opportunity assessment across energy supply chains</li>
-            <li>Investor and partner introductions for energy and logistics projects</li>
-            <li>Coordination of specialist advisers: technical, legal, insurance and finance</li>
-            <li>Sanctions-aware and regulation-first approach to every engagement</li>
-          </ul>
-        </div>
-      </div>
+    <div class="grid3">
+      <div class="card"><div class="k">Sourcing</div><p>Relationships with owners of real-world assets, starting with energy and established businesses that want to raise capital.</p></div>
+      <div class="card"><div class="k">Structuring</div><p>The asset or stake is held by a dedicated holding company. Investors hold tokens in that company. The owner deals with one shareholder.</p></div>
+      <div class="card"><div class="k">Regulated issue</div><p>Issuing the tokens, checking investors, custody and settlement are carried out by FCA-regulated firms. MOOZARS acts as originator.</p></div>
     </div>
   </div>
 </section>
 
-<section id="markets" class="markets">
+<section id="model" style="background:var(--card);">
   <div class="wrap">
-    <div class="u sec-label">Markets</div>
-    <h2>Built around where the demand is.</h2>
-    <p class="sec-intro">We supply buyers across several regions, with particular focus on markets where infrastructure investment and energy demand are growing fastest. We source to each destination's standards — because equipment is only useful if it meets the rules of the market it's entering.</p>
-
-    <div class="m-table" role="table" aria-label="Markets we serve">
-      <div class="m-row head u" role="row"><div role="columnheader">Market</div><div role="columnheader">Focus</div></div>
-      <div class="m-row" role="row"><div role="cell"><h4>Africa &amp; the Middle East</h4></div><div role="cell"><p>Regions with strong, growing demand for energy, power and infrastructure equipment.</p></div></div>
-      <div class="m-row" role="row"><div role="cell"><h4>United Kingdom &amp; Europe</h4></div><div role="cell"><p>Supply that meets UK and EU regulatory and documentation requirements.</p></div></div>
-      <div class="m-row" role="row"><div role="cell"><h4>Trade &amp; project buyers</h4></div><div role="cell"><p>From single consignments to ongoing supply for larger programmes.</p></div></div>
-      <div class="m-row" role="row"><div role="cell"><h4>Long-term relationships</h4></div><div role="cell"><p>We'd rather build repeat, reliable supply than chase one-off transactions.</p></div></div>
+    <div class="sec-head">
+      <span class="eyebrow">How it works</span>
+      <h2>One transaction, step by step</h2>
+    </div>
+    <div class="cycle cycle4">
+      <div class="step"><div class="n">1</div><h3>The asset</h3><p>An owner agrees to raise capital against an asset, or by selling a stake in a business.</p></div>
+      <div class="step"><div class="n">2</div><h3>The structure</h3><p>A dedicated holding company holds the asset or stake. Its shares are issued as tokens.</p></div>
+      <div class="step"><div class="n">3</div><h3>The placement</h3><p>A regulated platform checks and accepts institutional investors, and issues the tokens to them.</p></div>
+      <div class="step"><div class="n">4</div><h3>The record</h3><p>Ownership is recorded on a shared ledger. Tokens can only move between approved investors.</p></div>
     </div>
   </div>
 </section>
 
-<section id="approach" class="approach">
-  <div class="wrap">
-    <div class="u sec-label">Approach</div>
-    <h2>Diligence before the deal.</h2>
-    <p class="sec-intro">Buying industrial equipment across borders carries real risk — in quality, in compliance, and in delivery. Our whole value is in managing that risk properly, so a buyer receives exactly what was specified.</p>
-
-    <div class="a-list">
-      <div class="a-item">
-        <h4>Verified suppliers</h4>
-        <p>We work with manufacturers whose quality, certification and track record we've checked — not whoever quotes lowest.</p>
-      </div>
-      <div class="a-item">
-        <h4>Compliance to destination</h4>
-        <p>Equipment is sourced to meet the standards of the market it's going to, with the documentation to prove it.</p>
-      </div>
-      <div class="a-item">
-        <h4>Independent inspection</h4>
-        <p>Where it matters, goods are inspected before shipment — an independent check that protects the buyer.</p>
-      </div>
-      <div class="a-item">
-        <h4>Straight dealing</h4>
-        <p>Clear terms, honest advice on what fits and what doesn't, and a relationship built to last beyond one order.</p>
-      </div>
-    </div>
-  </div>
-</section>
-
-<section id="about" class="about">
-  <div class="wrap about-grid">
+<section class="feature" id="structure">
+  <div class="wrap inner">
     <div>
-      <div class="u sec-label">About us</div>
-      <h2>Straightforward dealing, across borders.</h2>
+      <span class="eyebrow">For asset owners</span>
+      <h2>The benefits of several investors, with the simplicity of one</h2>
+      <p>Owners raising capital often prefer a single buyer: one name on the register and one relationship. A tokenised holding company keeps that simplicity, while giving access to a wider group of institutional investors.</p>
+      <div class="pull">One shareholder on your register, institutional money behind it, and you approve who joins.</div>
     </div>
-    <div>
-      <p>Waste to Energy (UK) Ltd was founded in 2014 and is registered in England and Wales. Over more than a decade, the company has worked with buyers, manufacturers and project partners across the UK, Europe, Africa and the Middle East, sourcing equipment and supporting projects in energy, waste and industry.</p>
-      <p>The company is led by its founder and director, who brings over ten years of experience connecting international buyers with suppliers and coordinating cross-border projects. Our approach is simple: understand what the client needs, bring in the right specialists, and deal straightforwardly at every stage.</p>
+    <div class="liq-panel">
+      <div class="liq-stat">One shareholder</div>
+      <p>The holding company is the only new name on the owner&rsquo;s share register.</p>
+      <div class="liq-rule"></div>
+      <div class="liq-stat">Approved investors only</div>
+      <p>Tokens can only be held by investors that have been checked and approved.</p>
     </div>
   </div>
 </section>
 
-<section id="contact" class="contact">
-  <div class="wrap contact-grid">
-    <div>
-      <div class="u sec-label">Contact</div>
-      <h2>Tell us what you're working on.</h2>
-      <div class="rule-sm" aria-hidden="true"></div>
-      <p class="lead">Whether you're a buyer with a requirement, a manufacturer seeking a route to market, or a partner with an energy opportunity to assess, we'd be glad to talk. Tell us the requirement, the market and the scale, and we'll come back to you.</p>
-    </div>
-    <div class="cbox">
-      <div class="cfield"><div class="u k">Email</div><div class="v"><a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#119;&#97;&#115;&#116;&#101;&#116;&#111;&#101;&#110;&#101;&#114;&#103;&#121;&#117;&#107;&#46;&#99;&#111;&#109;">&#105;&#110;&#102;&#111;&#64;&#119;&#97;&#115;&#116;&#101;&#116;&#111;&#101;&#110;&#101;&#114;&#103;&#121;&#117;&#107;&#46;&#99;&#111;&#109;</a></div></div>
-      <div class="cfield"><div class="u k">Telephone</div><div class="v"><a href="tel:+447588500110">+44 7588 500 110</a></div></div>
-      <div class="cfield"><div class="u k">Web</div><div class="v">wastetoenergyuk.com</div></div>
-      <div class="cfield"><div class="u k">Company</div><div class="v">Waste to Energy (UK) Ltd &middot; No. 09021956</div></div>
-      <a href="&#109;&#97;&#105;&#108;&#116;&#111;&#58;&#105;&#110;&#102;&#111;&#64;&#119;&#97;&#115;&#116;&#101;&#116;&#111;&#101;&#110;&#101;&#114;&#103;&#121;&#117;&#107;&#46;&#99;&#111;&#109;" class="btn btn-navy">Start a conversation</a>
-    </div>
-  </div>
-</section>
-</main>
-
-<footer>
+<section id="energy">
   <div class="wrap">
-    <div>
-      <div class="fbrand">Waste to Energy <b>(UK)</b> Ltd</div>
-      <p class="legal">Registered in England &amp; Wales, No. 09021956. Registered office: Aston House, Redburn Road, Newcastle upon Tyne, NE5 1NB. <a href="https://www.tax.service.gov.uk/check-vat-number/enter-vat-details" target="_blank" rel="noopener noreferrer">VAT No. 278457454</a> &middot; <a href="https://data.companieshouse.gov.uk/doc/company/09021956" target="_blank" rel="noopener noreferrer">&copy; 2014&ndash;2026 Waste to Energy (UK) Ltd</a>. All rights reserved.<br><a href="privacy.html">Privacy Policy</a></p>
+    <div class="sec-head">
+      <span class="eyebrow">First market</span>
+      <h2>Energy first</h2>
+      <p>Tokenisation cannot create buyers and sellers on its own. Energy markets already have them, trading every day worldwide, with established pricing. That makes energy a strong first market for tokenised funding.</p>
     </div>
-    <p>Waste to Energy (UK) Ltd sources energy, renewable and industrial equipment for international buyers and provides energy and commodities advisory services. Equipment is sourced to meet applicable destination-market regulatory requirements; specific certification is confirmed on a per-order basis.</p>
+    <div class="facts">
+      <div class="fact"><div class="big">38.4m</div><div class="lab">Barrels of crude oil moved by sea every day</div></div>
+      <div class="fact"><div class="big">US$5.6bn</div><div class="lab">Tokenised commodities in March 2026, up from US$1.4bn in January 2025</div></div>
+      <div class="fact"><div class="big">115</div><div class="lab">Financial-service terms covered by MOOZARS UK trade marks</div></div>
+    </div>
+    <p class="src">Sources: <a href="https://www.bimco.org/news-insights/market-analysis/shipping-number-of-the-week/2026/0414-snow/">BIMCO, April 2026</a> &middot; <a href="https://www.coindesk.com/business/2026/10/05/tokenized-commodities-look-beyond-gold-as-lending-and-oil-open-new-markets">CoinGecko via CoinDesk, October 2026</a></p>
   </div>
-</footer>
+</section>
+
+<section id="status" style="background:var(--card);">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Where MOOZARS stands</span>
+      <h2>Current position</h2>
+    </div>
+    <div class="status-card">
+      <h3>In development</h3>
+      <p>MOOZARS LTD is a UK company (England &amp; Wales, no. 14157790) with UK trade mark protection across its activity.</p>
+      <ul>
+        <li>The platform is being built. No service is operating yet.</li>
+        <li>No revenue yet.</li>
+        <li>MOOZARS does not hold FCA authorisation. Regulated activities will be carried out by FCA-authorised firms.</li>
+      </ul>
+    </div>
+  </div>
+</section>
+
+<section id="contact">
+  <div class="wrap">
+    <div class="sec-head">
+      <span class="eyebrow">Corporate information</span>
+      <h2>MOOZARS LTD</h2>
+    </div>
+    <div class="corp">
+      <div class="block">
+        <h3>Company</h3>
+        <p>Registered in England &amp; Wales, no. 14157790.<br>
+        Verify via <a href="https://find-and-update.company-information.service.gov.uk/company/14157790">Companies House</a>.</p>
+      </div>
+      <div class="block">
+        <h3>Regulatory approach</h3>
+        <p>MOOZARS works as an originator. Tokenised investments are issued, placed, held and settled by FCA-authorised firms. MOOZARS intends to seek its own FCA permissions in due course.</p>
+      </div>
+      <div class="block">
+        <h3>Contact</h3>
+        <p>Further information available on request.<br>
+        <a href="mailto:info@moozars.com">info@moozars.com</a></p>
+      </div>
+      <div class="block">
+        <h3>Registered office</h3>
+        <p>Aston House, Newcastle upon Tyne,<br>NE5 1NB, United Kingdom</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<footer class="foot"><div class="wrap">
+  <span class="brand" style="font-family:var(--display); letter-spacing:.14em;">MOOZARS</span>
+  <span>&copy; 2022&ndash;2026 MOOZARS LTD. Registered in England &amp; Wales. For information only. Not an offer or solicitation of investment. Intended for professional and institutional investors, not retail clients. Capital is at risk.</span>
+</div></footer>
 
 </body>
 </html>
